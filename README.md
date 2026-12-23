@@ -15,7 +15,9 @@
 **Installer** : ajoutez ce dépôt dans HACS comme dépôt personnalisé (voir [Installation](#installation)). Une idée,
 un problème ? [Ouvrir une demande](https://github.com/astraeos-dev/Celeste_HA/issues/new/choose).
 
-**Projet actif** · un des projets d'Astraeos : [site web](https://astraeos-dev.github.io/Gaia/#/celeste-ha) ·
+<a href="https://astraeos-dev.github.io/Gaia/"><img src="assets/brand/astraeos-signature.svg" height="48" alt="Astræos"></a>
+
+**Projet actif** · un des projets d'Astræos : [site web](https://astraeos-dev.github.io/Gaia/#/celeste-ha) ·
 [Céleste](https://github.com/astraeos-dev/Celeste_App) · [Helios](https://github.com/astraeos-dev/Helios) ·
 [Météo & Confort](https://github.com/astraeos-dev/meteo_confort)
 
